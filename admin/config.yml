@@ -1,0 +1,51 @@
+backend:
+  name: git-gateway
+  branch: main
+locale: en
+media_folder: assets/pieces
+public_folder: /assets/pieces
+collections:
+  - name: archive
+    label: Archive
+    files:
+      - name: pieces
+        label: All pieces
+        file: pieces.json
+        format: json
+        fields:
+          - label: Pieces (drag to reorder, numbers follow the order)
+            label_singular: Piece
+            name: pieces
+            widget: list
+            summary: "{{fields.name}} {{fields.price}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Web address (letters and dashes, never change once live), name: slug, widget: string, pattern: ['^[a-z0-9-]+$', 'Only lowercase letters, numbers and dashes'] }
+              - { label: Price (e.g. €450, on request, or leave empty), name: price, widget: string, required: false }
+              - { label: Category, name: category, widget: select, options: [rings, grillz] }
+              - { label: Photo shape in the archive, name: aspect, widget: select, default: port, options: [{label: Tall (4:5), value: port}, {label: Square, value: sq}, {label: Wide landscape, value: land}, {label: Extra wide, value: wide}, {label: Extra tall, value: tall}] }
+              - { label: Material, name: material, widget: string, required: false }
+              - { label: Finish, name: finish, widget: string, required: false }
+              - { label: Stones, name: stones, widget: string, required: false }
+              - { label: Description, name: description, widget: text, required: false }
+              - { label: Photos (first one is the cover), name: photos, widget: list, field: { label: Photo, name: image, widget: image } }
+              - { label: Photo description (for screen readers), name: alt, widget: string, required: false }
+      - name: about
+        label: About page
+        file: about.json
+        format: json
+        fields:
+          - { label: Headline, name: headline, widget: string }
+          - { label: Portrait photo, name: portrait, widget: image }
+          - { label: Portrait description (for screen readers), name: portrait_alt, widget: string, required: false }
+          - { label: "Text (leave an empty line between paragraphs. Put *stars* around words to make them italic)", name: text, widget: text }
+      - name: contact
+        label: Contact page
+        file: contact.json
+        format: json
+        fields:
+          - { label: Headline, name: headline, widget: text }
+          - { label: Email, name: email, widget: string }
+          - { label: Phone, name: phone, widget: string }
+          - { label: "Instagram name (without @)", name: instagram, widget: string }
+          - { label: Note under the list, name: note, widget: text, required: false }
