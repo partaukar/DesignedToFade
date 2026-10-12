@@ -1,0 +1,184 @@
+{
+  "pieces": [
+    {
+      "slug": "vool",
+      "name": "Vool",
+      "price": "",
+      "category": "rings",
+      "aspect": "port",
+      "material": "925 silver · unplated",
+      "finish": "cast, hand-finished",
+      "stones": "",
+      "description": "Cast in 925 silver, finished by hand and left unplated, so it darkens with wear. Heavier than it looks, made to be felt through the day. This is the only one.",
+      "photos": [
+        "assets/photos/piece-01-a.jpg",
+        "assets/photos/piece-01-b.jpg",
+        "assets/photos/piece-01-c.jpg"
+      ],
+      "alt": "Silver link bracelet and rings on moss"
+    },
+    {
+      "slug": "korro",
+      "name": "Korro",
+      "price": "",
+      "category": "rings",
+      "aspect": "port",
+      "material": "925 silver",
+      "finish": "sandcast",
+      "stones": "various, set to order",
+      "description": "Silver, cast by hand. The outside keeps the texture of the mould, the inside is polished for wear. Custom big stone set into the band. Every piece is unique.",
+      "photos": [
+        "assets/photos/piece-02-a.jpg",
+        "assets/photos/piece-02-b.jpg",
+        "assets/photos/piece-02-c.jpg",
+        "assets/photos/piece-02-d.jpg"
+      ],
+      "alt": "Silver ring with a green stone"
+    },
+    {
+      "slug": "korro-2",
+      "name": "Korro",
+      "price": "",
+      "category": "rings",
+      "aspect": "port",
+      "material": "925 silver",
+      "finish": "sandcast",
+      "stones": "various, set to order",
+      "description": "Silver, cast by hand. The outside keeps the texture of the mould, the inside is polished for wear. Custom small stone set into the band. Every piece is unique.",
+      "photos": [
+        "assets/photos/piece-03-a.jpg",
+        "assets/photos/piece-03-b.jpg",
+        "assets/photos/piece-03-c.jpg"
+      ],
+      "alt": "Silver ring with small stones"
+    },
+    {
+      "slug": "korro-3",
+      "name": "Korro",
+      "price": "",
+      "category": "rings",
+      "aspect": "port",
+      "material": "925 silver",
+      "finish": "sandcast",
+      "stones": "",
+      "description": "Silver, cast by hand. The outside keeps the texture of the mould, the inside is polished for wear. Every piece is unique.",
+      "photos": [
+        "assets/photos/piece-04-a.jpg",
+        "assets/photos/piece-04-b.jpg"
+      ],
+      "alt": "Silver ring, no stone"
+    },
+    {
+      "slug": "piece-05",
+      "name": "Lorem ipsum",
+      "price": "€000",
+      "category": "grillz",
+      "aspect": "sq",
+      "material": "925 silver · unplated",
+      "finish": "cast, hand-finished",
+      "stones": "",
+      "description": "Cast in 925 silver, finished by hand and left unplated, so it darkens with wear. Heavier than it looks, made to be felt through the day. This is the only one.",
+      "photos": [
+        "assets/photos/piece-05-b.png",
+        "assets/photos/piece-05-a.jpg",
+        "assets/photos/piece-05-c.png"
+      ],
+      "alt": "Silver grillz on a plaster cast, in moss"
+    },
+    {
+      "slug": "piece-06",
+      "name": "Lorem ipsum",
+      "price": "on request",
+      "category": "grillz",
+      "aspect": "land",
+      "material": "925 silver · unplated",
+      "finish": "cast, hand-finished",
+      "stones": "",
+      "description": "Cast in 925 silver, finished by hand and left unplated, so it darkens with wear. Heavier than it looks, made to be felt through the day. This is the only one.",
+      "photos": [
+        "assets/photos/piece-06-a.jpg",
+        "assets/photos/piece-06-b.jpg"
+      ],
+      "alt": "Silver grillz worn, close up"
+    },
+    {
+      "slug": "lucky-charms",
+      "name": "Lucky Charms",
+      "price": "€000",
+      "category": "rings",
+      "aspect": "port",
+      "material": "925 silver",
+      "finish": "hand finish",
+      "stones": "set to order",
+      "description": "Heavy domed silver rings, each set with a single coloured stone in pink, green, blue or violet.",
+      "photos": [
+        "assets/photos/piece-07-a.png",
+        "assets/photos/piece-07-b.png",
+        "assets/photos/piece-07-c.png",
+        "assets/photos/piece-07-d.png"
+      ],
+      "alt": "Silver rings with coloured stones, worn on both hands"
+    },
+    {
+      "slug": "piece-08",
+      "name": "Lorem ipsum",
+      "price": "€000",
+      "category": "grillz",
+      "aspect": "land",
+      "material": "925 silver · unplated",
+      "finish": "cast, hand-finished",
+      "stones": "",
+      "description": "Silver grillz, cast and finished by hand.",
+      "photos": [
+        "assets/photos/piece-08-a.png",
+        "assets/photos/piece-08-b.png"
+      ],
+      "alt": "Silver grillz on a plaster cast"
+    },
+    {
+      "slug": "piece-09",
+      "name": "Lorem ipsum",
+      "price": "€000",
+      "category": "grillz",
+      "aspect": "land",
+      "material": "925 silver · unplated",
+      "finish": "cast, hand-finished",
+      "stones": "",
+      "description": "Openwork silver grillz, cast and finished by hand.",
+      "photos": [
+        "assets/photos/piece-09-a.png"
+      ],
+      "alt": "Openwork silver grillz on a plaster cast"
+    },
+    {
+      "slug": "piece-10",
+      "name": "Lorem ipsum",
+      "price": "€000",
+      "category": "grillz",
+      "aspect": "sq",
+      "material": "925 silver · unplated",
+      "finish": "cast, hand-finished",
+      "stones": "set to order",
+      "description": "Silver grillz with a small stone, cast and finished by hand.",
+      "photos": [
+        "assets/photos/piece-10-a.png"
+      ],
+      "alt": "Silver grillz with a small stone, on a plaster cast"
+    },
+    {
+      "slug": "piece-11",
+      "name": "Lorem ipsum",
+      "price": "€000",
+      "category": "grillz",
+      "aspect": "port",
+      "material": "925 silver · unplated",
+      "finish": "cast, hand-finished",
+      "stones": "",
+      "description": "Silver grillz, cast and finished by hand.",
+      "photos": [
+        "assets/photos/piece-11-a.png"
+      ],
+      "alt": "Silver grillz with curling shapes, among red plants and moss"
+    }
+  ]
+}
