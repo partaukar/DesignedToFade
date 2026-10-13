@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: berit1-sudo/DesignedToFade
+  repo: partaukar/DesignedToFade
   branch: main
 locale: en
 media_folder: assets/photos
