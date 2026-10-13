@@ -3,8 +3,8 @@ backend:
   repo: berit1-sudo/DesignedToFade
   branch: main
 locale: en
-media_folder: assets/pieces
-public_folder: /assets/pieces
+media_folder: assets/photos
+public_folder: /assets/photos
 collections:
   - name: archive
     label: Archive
