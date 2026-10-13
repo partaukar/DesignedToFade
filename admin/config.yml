@@ -1,5 +1,6 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: berit1-sudo/DesignedToFade
   branch: main
 locale: en
 media_folder: assets/pieces
