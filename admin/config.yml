@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: partaukar/DesignedToFade
+  repo: berit1-sudo/DesignedToFade
   branch: main
 locale: en
 media_folder: assets/photos
@@ -31,6 +31,15 @@ collections:
               - { label: Description, name: description, widget: text, required: false }
               - { label: Photos (first one is the cover), name: photos, widget: list, field: { label: Photo, name: image, widget: image } }
               - { label: Photo description (for screen readers), name: alt, widget: string, required: false }
+      - name: sitecopy
+        label: Page text (home and about)
+        file: site.json
+        format: json
+        fields:
+          - { label: "Home, line above the archive (bright)", name: archive_main, widget: string }
+          - { label: "Home, line above the archive (grey italic, follows the line above)", name: archive_sub, widget: string }
+          - { label: "Closing statement (bright)", name: statement_main, widget: text }
+          - { label: "Closing statement (grey italic, follows the text above)", name: statement_em, widget: text }
       - name: about
         label: About page
         file: about.json
