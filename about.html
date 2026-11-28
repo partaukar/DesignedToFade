@@ -357,7 +357,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 <!-- ============ STATEMENT ============ -->
 <section class="statement">
   <div class="container">
-    <p>Made in Tallinn since 2023. Reached for each morning. Carried through the hours. <em>Warm by noon. Marked by the day by nightfall.</em></p>
+    <p><span data-copy="statement_main">Made in Tallinn since 2023. Reached for each morning. Carried through the hours.</span> <em data-copy="statement_em">Warm by noon. Marked by the day by nightfall.</em></p>
   </div>
 </section>
 
@@ -385,7 +385,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
   function fit(){
     if(innerWidth<=600){root.style.removeProperty('--lead');return;}
     var w=0;
-    lines.forEach(function(h){
+    (window.dtfLine?[window.dtfLine]:lines).forEach(function(h){
       var t=document.createElement('div');
       t.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-family:var(--font-serif);font-size:100px;line-height:1;left:0;top:0';
       t.innerHTML=h;document.body.appendChild(t);
