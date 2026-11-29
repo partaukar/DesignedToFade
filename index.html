@@ -219,11 +219,12 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
   font-size:11px;font-weight:700;line-height:1.5;
   text-transform:lowercase;color:var(--ink);
 }
-.archive-intro h2{margin:0;display:inline;white-space:nowrap;font-family:var(--font-serif);font-weight:400;
+.archive-intro h2{margin:0;display:block;white-space:normal;font-family:var(--font-serif);font-weight:400;
   font-size:var(--lead,clamp(16px,2.7vw,52px));line-height:1.06;
-  text-transform:none;text-wrap:nowrap;
+  text-transform:none;text-wrap:pretty;
 }
-.archive-intro .measure{max-width:none;white-space:nowrap;}
+.archive-intro .measure{max-width:none;white-space:normal;}
+.archive-intro h2 em{font-style:italic;}
 .archive-sub{margin:0 0 0 .22em;display:inline;white-space:nowrap;font-family:var(--font-serif);font-style:italic;font-size:var(--lead,clamp(16px,2.7vw,52px));line-height:1.06;color:#8f8c86;}
 
 /* ============================================================
@@ -303,7 +304,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 .statement .container{max-width:none;margin:0;padding-inline:var(--pad-x);}
 .statement p{max-width:none;}
 .statement p{text-wrap:pretty;font-family:var(--font-serif);font-style:normal;font-size:var(--lead,clamp(22px,3.2vw,40px));font-weight:400;line-height:1.06;letter-spacing:normal;}
-.statement p em{font-style:italic;color:#8f8c86;}
+.statement p em{font-style:italic;}
 
 /* ============================================================
    FOOTER — minimal: mark, a few links, one credit line
@@ -398,7 +399,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 <section class="archive" id="archive">
   <div class="archive-intro">
     <div class="measure">
-    <h2 data-copy="archive_main">Hand finished silver, one of one pieces.</h2> <p class="archive-sub" data-copy="archive_sub">A grounding force for those afloat.</p>
+    <h2 data-html="archive_html">Hand finished silver, one of one pieces. <em><span style="color:#8f8c86">A grounding force for those afloat.</span></em></h2>
     </div>
   </div>
 
@@ -418,7 +419,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 <!-- ============ STATEMENT ============ -->
 <section class="statement" id="about">
   <div class="container">
-    <p><span data-copy="statement_main">Made in Tallinn since 2023. Reached for each morning. Carried through the hours.</span> <em data-copy="statement_em">Warm by noon. Marked by the day by nightfall.</em></p>
+    <p data-html="statement_html">Made in Tallinn since 2023. Reached for each morning. Carried through the hours. <em><span style="color:#8f8c86">Warm by noon. Marked by the day by nightfall.</span></em></p>
   </div>
 </section>
 
@@ -509,7 +510,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
   function fit(){
     if(innerWidth<=600){root.style.removeProperty('--lead');return;}
     var w=0;
-    (window.dtfLine?[window.dtfLine]:lines).forEach(function(h){
+    lines.forEach(function(h){
       var t=document.createElement('div');
       t.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-family:var(--font-serif);font-size:100px;line-height:1;left:0;top:0';
       t.innerHTML=h;document.body.appendChild(t);

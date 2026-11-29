@@ -1,12 +1,24 @@
-/* page copy follows site.json (edited in /admin) */
-fetch('site.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
-  document.querySelectorAll('[data-copy]').forEach(function(e){var v=d[e.getAttribute('data-copy')];if(v)e.textContent=v});
-  var m=d.archive_main,s=d.archive_sub;
-  if(m&&s){var t=document.createElement('div');t.textContent=m;var a=t.innerHTML;t.textContent=s;window.dtfLine=a+' <i>'+t.innerHTML+'</i>'}
-  dispatchEvent(new Event('resize'));
-}).catch(function(){});
 /* footer Instagram link follows contact.json, on every page */
-fetch('contact.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(c){
-  if(!c.instagram)return;
-  document.querySelectorAll('a[href^="https://instagram.com/"]').forEach(function(a){a.href='https://instagram.com/'+c.instagram});
-}).catch(function(){});
+
+/* page text follows site.json (edited in /admin). Only italics, bold and text colour are allowed through; font size stays fixed by the page CSS. */
+(function(){
+  function clean(html){
+    var t=document.createElement('template');t.innerHTML=html;
+    (function walk(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3)return;
+      if(c.nodeType!==1){c.remove();return;}
+      var tag=c.tagName.toLowerCase();walk(c);
+      if(tag==='i'||tag==='em'||tag==='b'||tag==='strong'||tag==='br')return;
+      if(tag==='span'){var m=(c.getAttribute('style')||'').match(/color:\s*(#[0-9a-f]{3,8}|rgb\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*\))/i);
+        c.removeAttribute('style');[].slice.call(c.attributes).forEach(function(a){c.removeAttribute(a.name)});
+        if(m)c.setAttribute('style','color:'+m[1]);return;}
+      c.replaceWith.apply(c,[].slice.call(c.childNodes));
+    })})(t.content);
+    return t.innerHTML;
+  }
+  window.dtfClean=clean;
+  fetch('site.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+    document.querySelectorAll('[data-html]').forEach(function(e){var v=d[e.getAttribute('data-html')];if(v)e.innerHTML=clean(v)});
+    dispatchEvent(new Event('resize'));
+  }).catch(function(){});
+})();

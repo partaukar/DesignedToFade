@@ -249,7 +249,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 .statement .container{max-width:none;margin:0;padding-inline:var(--pad-x);}
 .statement p{max-width:none;}
 .statement p{text-wrap:pretty;font-family:var(--font-serif);font-style:normal;font-size:var(--lead,clamp(22px,3.2vw,40px));font-weight:400;line-height:1.06;letter-spacing:normal;}
-.statement p em{font-style:italic;color:#8f8c86;}
+.statement p em{font-style:italic;}
 
 /* ============================================================
    FOOTER — minimal: mark, a few links, one credit line
@@ -357,7 +357,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 <!-- ============ STATEMENT ============ -->
 <section class="statement">
   <div class="container">
-    <p><span data-copy="statement_main">Made in Tallinn since 2023. Reached for each morning. Carried through the hours.</span> <em data-copy="statement_em">Warm by noon. Marked by the day by nightfall.</em></p>
+    <p data-html="statement_html">Made in Tallinn since 2023. Reached for each morning. Carried through the hours. <em><span style="color:#8f8c86">Warm by noon. Marked by the day by nightfall.</span></em></p>
   </div>
 </section>
 
@@ -385,7 +385,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
   function fit(){
     if(innerWidth<=600){root.style.removeProperty('--lead');return;}
     var w=0;
-    (window.dtfLine?[window.dtfLine]:lines).forEach(function(h){
+    lines.forEach(function(h){
       var t=document.createElement('div');
       t.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-family:var(--font-serif);font-size:100px;line-height:1;left:0;top:0';
       t.innerHTML=h;document.body.appendChild(t);
