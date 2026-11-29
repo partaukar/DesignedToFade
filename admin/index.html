@@ -30,7 +30,7 @@ var Control=createClass({
    h('div',{style:{marginBottom:'8px'}},tools),
    h('div',{ref:function(el){self.ed=el},contentEditable:true,suppressContentEditableWarning:true,onInput:function(){self.props.onChange(clean(self.ed.innerHTML))},
     style:{minHeight:'90px',padding:'14px',background:'#0a0a0a',color:'#e6e4dc',fontFamily:'Georgia,serif',fontSize:'20px',lineHeight:1.3,borderRadius:'4px',outline:'none'}}),
-   h('div',{style:{marginTop:'6px',font:'12px system-ui',color:'#777'}},'Select words, then use Italic, Bold or a colour. Font size is set by the site and cannot change. Long text wraps onto more lines at the same size.'));}
+   h('div',{style:{marginTop:'6px',font:'12px system-ui',color:'#777'}},''));}
 });
 var Preview=createClass({render:function(){return h('div',{dangerouslySetInnerHTML:{__html:clean(this.props.value)},style:{fontFamily:'Georgia,serif',fontSize:'20px'}})}});
 CMS.registerWidget('richline',Control,Preview);
