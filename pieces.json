@@ -37,35 +37,20 @@
     },
     {
       "photos": [
-        "assets/photos/piece-03-a.jpg",
-        "assets/photos/piece-03-b.jpg",
-        "assets/photos/piece-03-c.jpg"
+        "assets/photos/piece-07-a.png",
+        "assets/photos/piece-07-b.png",
+        "assets/photos/piece-07-c.png",
+        "assets/photos/piece-07-d.png"
       ],
       "material": "925 silver",
       "price": "",
-      "alt": "Silver ring with small stones",
-      "name": "Korro",
-      "slug": "korro-2",
-      "stones": "various, set to order",
-      "finish": "sandcast",
+      "alt": "Silver rings with coloured stones, worn on both hands",
+      "name": "lucky charms",
+      "slug": "lucky-charms",
+      "stones": "set to order",
+      "finish": "high-polish",
       "aspect": "port",
-      "description": "Silver, cast by hand. The outside keeps the texture of the mould, the inside is polished for wear. Custom small stone set into the band. Every piece is unique.",
-      "category": "rings"
-    },
-    {
-      "photos": [
-        "assets/photos/piece-04-a.jpg",
-        "assets/photos/piece-04-b.jpg"
-      ],
-      "material": "925 silver",
-      "price": "",
-      "alt": "Silver ring, no stone",
-      "name": "Korro",
-      "slug": "korro-3",
-      "stones": "",
-      "finish": "sandcast",
-      "aspect": "port",
-      "description": "Silver, cast by hand. The outside keeps the texture of the mould, the inside is polished for wear. Every piece is unique.",
+      "description": "large hollow round rings, finished with an optional stone setting and high-polish. into every ring goes hours of rigorous work with a hammer and a punch to achieve the round look.",
       "category": "rings"
     },
     {
@@ -100,24 +85,6 @@
       "aspect": "land",
       "description": "Cast in 925 silver, finished by hand and left unplated, so it darkens with wear. Heavier than it looks, made to be felt through the day. This is the only one.",
       "category": "grillz"
-    },
-    {
-      "photos": [
-        "assets/photos/piece-07-a.png",
-        "assets/photos/piece-07-b.png",
-        "assets/photos/piece-07-c.png",
-        "assets/photos/piece-07-d.png"
-      ],
-      "material": "925 silver",
-      "price": "€000",
-      "alt": "Silver rings with coloured stones, worn on both hands",
-      "name": "Lucky Charms",
-      "slug": "lucky-charms",
-      "stones": "set to order",
-      "finish": "hand finish",
-      "aspect": "port",
-      "description": "Heavy domed silver rings, each set with a single coloured stone in pink, green, blue or violet.",
-      "category": "rings"
     },
     {
       "photos": [
