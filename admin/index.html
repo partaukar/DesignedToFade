@@ -1,4 +1,38 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Designed to Fade — edit pieces</title>
 </head>
-<body><script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script></body></html>
+<body><script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+<script>
+(function(){
+var COLORS=[['Bright','#e6e4dc'],['Grey','#8f8c86'],['Patina','#8a9a86']];
+function clean(html){var t=document.createElement('template');t.innerHTML=html||'';
+ (function walk(n){[].slice.call(n.childNodes).forEach(function(c){
+  if(c.nodeType===3)return;if(c.nodeType!==1){c.remove();return;}
+  var tag=c.tagName.toLowerCase();walk(c);
+  if(tag==='i')return c.replaceWith(Object.assign(document.createElement('em'),{innerHTML:c.innerHTML}));
+  if(tag==='b')return c.replaceWith(Object.assign(document.createElement('strong'),{innerHTML:c.innerHTML}));
+  if(tag==='em'||tag==='strong'||tag==='br')return;
+  if(tag==='span'){var m=(c.getAttribute('style')||'').match(/color:\s*(#[0-9a-f]{3,8}|rgb\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*\))/i);
+   [].slice.call(c.attributes).forEach(function(a){c.removeAttribute(a.name)});
+   if(m){var v=m[1];if(v.indexOf('rgb')===0){v='#'+v.match(/\d+/g).map(function(x){return ('0'+(+x).toString(16)).slice(-2)}).join('')}c.setAttribute('style','color:'+v);return}
+   return c.replaceWith.apply(c,[].slice.call(c.childNodes));}
+  c.replaceWith.apply(c,[].slice.call(c.childNodes));
+ })})(t.content);return t.innerHTML;}
+var btn={font:'14px system-ui',padding:'6px 12px',border:'1px solid #bbb',background:'#fff',cursor:'pointer',borderRadius:'4px',marginRight:'6px'};
+var Control=createClass({
+ componentDidMount:function(){this.ed.innerHTML=clean(this.props.value);},
+ cmd:function(c,v){this.ed.focus();document.execCommand('styleWithCSS',false,true);document.execCommand(c,false,v);this.props.onChange(clean(this.ed.innerHTML));},
+ render:function(){var self=this;
+  var tools=[h('button',{type:'button',style:Object.assign({},btn,{fontStyle:'italic',fontFamily:'Georgia,serif'}),onMouseDown:function(e){e.preventDefault();self.cmd('italic')}},'Italic'),
+   h('button',{type:'button',style:Object.assign({},btn,{fontWeight:700}),onMouseDown:function(e){e.preventDefault();self.cmd('bold')}},'Bold')];
+  COLORS.forEach(function(c){tools.push(h('button',{type:'button',title:c[0],style:Object.assign({},btn,{display:'inline-flex',alignItems:'center',gap:'6px'}),onMouseDown:function(e){e.preventDefault();self.cmd('foreColor',c[1])}},h('span',{style:{width:'12px',height:'12px',borderRadius:'50%',background:c[1],border:'1px solid #888'}}),c[0]))});
+  return h('div',{},
+   h('div',{style:{marginBottom:'8px'}},tools),
+   h('div',{ref:function(el){self.ed=el},contentEditable:true,suppressContentEditableWarning:true,onInput:function(){self.props.onChange(clean(self.ed.innerHTML))},
+    style:{minHeight:'90px',padding:'14px',background:'#0a0a0a',color:'#e6e4dc',fontFamily:'Georgia,serif',fontSize:'20px',lineHeight:1.3,borderRadius:'4px',outline:'none'}}),
+   h('div',{style:{marginTop:'6px',font:'12px system-ui',color:'#777'}},'Select words, then use Italic, Bold or a colour. Font size is set by the site and cannot change. Long text wraps onto more lines at the same size.'));}
+});
+var Preview=createClass({render:function(){return h('div',{dangerouslySetInnerHTML:{__html:clean(this.props.value)},style:{fontFamily:'Georgia,serif',fontSize:'20px'}})}});
+CMS.registerWidget('richline',Control,Preview);
+})();
+</script></body></html>
