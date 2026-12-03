@@ -55,13 +55,12 @@
     },
     {
       "photos": [
-        "assets/photos/piece-05-b.png",
         "assets/photos/piece-05-a.jpg",
-        "assets/photos/piece-05-c.png"
+        "/assets/photos/026a2147-2.jpg"
       ],
       "material": "925 silver · unplated",
       "price": "€000",
-      "alt": "Silver grillz on a plaster cast, in moss",
+      "alt": "",
       "name": "grillz",
       "slug": "piece-05",
       "stones": "",
