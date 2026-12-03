@@ -62,7 +62,7 @@
       "material": "925 silver · unplated",
       "price": "€000",
       "alt": "Silver grillz on a plaster cast, in moss",
-      "name": "Lorem ipsum",
+      "name": "grillz",
       "slug": "piece-05",
       "stones": "",
       "finish": "cast, hand-finished",
@@ -84,67 +84,6 @@
       "finish": "cast, hand-finished",
       "aspect": "land",
       "description": "Cast in 925 silver, finished by hand and left unplated, so it darkens with wear. Heavier than it looks, made to be felt through the day. This is the only one.",
-      "category": "grillz"
-    },
-    {
-      "photos": [
-        "assets/photos/piece-08-a.png",
-        "assets/photos/piece-08-b.png"
-      ],
-      "material": "925 silver · unplated",
-      "price": "€000",
-      "alt": "Silver grillz on a plaster cast",
-      "name": "Lorem ipsum",
-      "slug": "piece-08",
-      "stones": "",
-      "finish": "cast, hand-finished",
-      "aspect": "land",
-      "description": "Silver grillz, cast and finished by hand.",
-      "category": "grillz"
-    },
-    {
-      "photos": [
-        "assets/photos/piece-09-a.png"
-      ],
-      "material": "925 silver · unplated",
-      "price": "€000",
-      "alt": "Openwork silver grillz on a plaster cast",
-      "name": "Lorem ipsum",
-      "slug": "piece-09",
-      "stones": "",
-      "finish": "cast, hand-finished",
-      "aspect": "land",
-      "description": "Openwork silver grillz, cast and finished by hand.",
-      "category": "grillz"
-    },
-    {
-      "photos": [
-        "assets/photos/piece-10-a.png"
-      ],
-      "material": "925 silver · unplated",
-      "price": "€000",
-      "alt": "Silver grillz with a small stone, on a plaster cast",
-      "name": "Lorem ipsum",
-      "slug": "piece-10",
-      "stones": "set to order",
-      "finish": "cast, hand-finished",
-      "aspect": "sq",
-      "description": "Silver grillz with a small stone, cast and finished by hand.",
-      "category": "grillz"
-    },
-    {
-      "photos": [
-        "assets/photos/piece-11-a.png"
-      ],
-      "material": "925 silver · unplated",
-      "price": "€000",
-      "alt": "Silver grillz with curling shapes, among red plants and moss",
-      "name": "Lorem ipsum",
-      "slug": "piece-11",
-      "stones": "",
-      "finish": "cast, hand-finished",
-      "aspect": "port",
-      "description": "Silver grillz, cast and finished by hand.",
       "category": "grillz"
     }
   ]
