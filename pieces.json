@@ -58,7 +58,7 @@
         "assets/photos/piece-05-a.jpg",
         "/assets/photos/026a2147-2.jpg"
       ],
-      "material": "925 silver · unplated",
+      "material": "925 silver",
       "price": "€000",
       "alt": "",
       "name": "grillz",
@@ -66,23 +66,7 @@
       "stones": "",
       "finish": "cast, hand-finished",
       "aspect": "sq",
-      "description": "Cast in 925 silver, finished by hand and left unplated, so it darkens with wear. Heavier than it looks, made to be felt through the day. This is the only one.",
-      "category": "grillz"
-    },
-    {
-      "photos": [
-        "assets/photos/piece-06-a.jpg",
-        "assets/photos/piece-06-b.jpg"
-      ],
-      "material": "925 silver · unplated",
-      "price": "on request",
-      "alt": "Silver grillz worn, close up",
-      "name": "Lorem ipsum",
-      "slug": "piece-06",
-      "stones": "",
-      "finish": "cast, hand-finished",
-      "aspect": "land",
-      "description": "Cast in 925 silver, finished by hand and left unplated, so it darkens with wear. Heavier than it looks, made to be felt through the day. This is the only one.",
+      "description": "photoshoot with grillz for a client - 2 top, 8 bottom. high polished",
       "category": "grillz"
     }
   ]
